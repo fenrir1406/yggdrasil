@@ -2,25 +2,26 @@
   "risk": {
     "lead": {
       "name": "Food Inflation Risk",
-      "level": "Elevated",
-      "levelPct": 72,
-      "color": "#e25c4a",
-      "trend": "Elevated into Q1 2027",
-      "summary": "The dominant transmission channel, now realised. A ~13%-below-normal southwest monsoon — the worst since 2015 — concentrated in the southern peninsula and east, with southern reservoirs ~43% below average, keeps pulses, oilseeds and select vegetables under price pressure through the Oct–Dec window and into Q1 2027. Adequate national grain stocks cap the downside, but the distributional damage and a record El Niño's warm, dry winter tilt sustain the risk.",
+      "level": "High",
+      "levelPct": 80,
+      "color": "#c0392b",
+      "trend": "Realised — CPI breached RBI's 6% ceiling in Oct (6.09%); Nov tracking ~6.3%",
+      "summary": "The dominant channel, now fully realised and past a policy threshold. Headline CPI hit 6.09% in October — the first breach of the RBI's 6% upper tolerance limit in the new series — with food inflation ~8.9%; a poll of 14 economists sees November at a 39-month-high ~6.3% and food near 10% (official print Dec 12). A ~13%-below-normal monsoon (worst since 2015), concentrated in the southern peninsula and east with southern reservoirs well below average, kept pulses, cereals, sugar and vegetables bid through the peak El Niño window. The RBI is now widely expected to hike 25bp in December — the outcome this dashboard flagged in August. Peak food-price pressure is landing exactly on the Oct–Dec El Niño peak and into pre-Budget season.",
       "drivers": [
-        "Southwest monsoon closed ~13% below normal (worst since 2015); south & east hardest hit",
-        "Southern reservoirs ~43% below average — rabi irrigation and drinking-water stress",
-        "Record El Niño's warm, dry winter tilt over north/central India pressures the rabi crop",
-        "Oct–Dec northeast monsoon the swing factor for southern supply and prices"
+        "Headline CPI 6.09% (Oct) breached the RBI's 6% ceiling for the first time in the new series; Nov tracking ~6.3%",
+        "Food inflation ~8.9% (Oct) heading toward ~10% (Nov) — cereals, pulses and sugar leading",
+        "Worst monsoon since 2015 (~−13%) with southern/eastern reservoirs well below average into rabi",
+        "RBI December 25bp hike now the consensus call — the tightening this channel pointed to",
+        "Peak food pressure aligned with the Oct–Dec El Niño peak and pre-Budget sensitivity"
       ]
     },
     "channels": [
       {
         "name": "Drought Risk",
         "level": "Elevated",
-        "levelPct": 60,
+        "levelPct": 55,
         "color": "#e25c4a",
-        "note": "Southern peninsula acute (reservoirs ~43% below avg); north/central eased by July–Aug."
+        "note": "Southern/eastern reservoirs well below average after the worst monsoon since 2015; rabi and summer water the concern."
       },
       {
         "name": "Agriculture Risk",
@@ -48,9 +49,9 @@
         "level": "Elevated",
         "levelPct": 58,
         "color": "#e25c4a",
-        "note": "Southern hydro and rabi irrigation exposed to the ~43%-below-average reservoir deficit."
+        "note": "Southern and eastern basins drawn down into rabi; hydro (NHPC, JSW) and drinking-water stress through Q1–Q2 2027."
       }
     ],
-    "riskInference": "With the southwest monsoon closed ~13% below normal and El Niño at record strength, the risk picture has hardened from the spring's forecast into a realised, south-weighted stress. Food inflation remains the channel to position around, but the locus has shifted: the national grain buffer holds, yet the southern peninsula and east carry an acute drought-and-water deficit (reservoirs ~43% below average) into the rabi season. The Oct–Dec northeast monsoon — which a record El Niño typically enhances — is now the single most important swing factor: a wet northeast monsoon relieves the south, a dry one compounds the deficit into a difficult Q1 2027."
+    "riskInference": "The channel has gone from forecast to realised to policy-relevant. Food inflation drove headline CPI through the RBI's 6% ceiling in October (6.09%, first in the new series) and is tracking higher still in November (~6.3%, a 39-month high), with food near 10%. The reservoir buffer and the late +IOD averted outright supply collapse, but the ~13%-below monsoon — the worst since 2015 — still tightened the price-sensitive crops, and the timing aligned exactly as flagged: peak food pressure on the Oct–Dec El Niño peak, into pre-Budget season, forcing the RBI's hand toward a December hike. The forward read: with El Niño set to decay and a La Niña watch opening for H2 2027, the 2027 kharif backdrop could flip — but Q1 2027 inflation stays the binding constraint."
   }
 }
