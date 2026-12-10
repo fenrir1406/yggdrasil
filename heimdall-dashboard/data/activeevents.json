@@ -1,19 +1,90 @@
 {
   "activeEvents": {
-    "intro": "A live register of high-impact weather events worldwide \u2014 tropical cyclones, floods, droughts and wildfires \u2014 each placed on the map and ranked by alert level. Use the region filter to isolate any part of the world. This is the repository's front door: what is active now, where, and how severe.",
-    "asOf": "19 Aug 2026",
-    "note": "Seeded snapshot of major active events, web-verified to 5\u201319 Aug 2026. Alert levels here are indicative, assigned from cited severity; running <code>fetch_events.py</code> replaces this list with the live GDACS feed and its official green / orange / red levels. Sources: GDACS, EFFIS (Europe), NIFC (US), national disaster authorities.",
-    "regions": ["All", "Americas", "Europe", "Asia", "Africa", "Oceania"],
-    "rows": [
-      {"type": "Wildfire", "code": "WF", "name": "US wildfire season (Northwest)", "region": "United States", "grp": "Americas", "alert": "red", "metric": "7.2M acres YTD \u00b7 PL 5", "date": "2026-08-16", "lat": 45.5, "lon": -121.5},
-      {"type": "Wildfire", "code": "WF", "name": "SW Europe wildfires (Spain, France, Portugal)", "region": "Europe", "grp": "Europe", "alert": "red", "metric": "EFFIS: 584k ha EU YTD \u00b7 Spain & France records", "date": "2026-08-12", "lat": 40.4, "lon": -4.0},
-      {"type": "Flood", "code": "FL", "name": "Assam / Brahmaputra floods", "region": "India", "grp": "Asia", "alert": "red", "metric": "100+ deaths \u00b7 700k+ displaced", "date": "2026-08-10", "lat": 26.2, "lon": 92.9},
-      {"type": "Flood", "code": "FL", "name": "Monsoon floods & flash floods", "region": "Pakistan", "grp": "Asia", "alert": "red", "metric": "126+ deaths since 26 Jun", "date": "2026-08-05", "lat": 31.5, "lon": 72.5},
-      {"type": "Wildfire", "code": "WF", "name": "SE Europe wildfires (Greece, Balkans)", "region": "Europe", "grp": "Europe", "alert": "orange", "metric": "Active blazes \u00b7 evacuations", "date": "2026-08-14", "lat": 40.6, "lon": 22.9},
-      {"type": "Drought", "code": "DR", "name": "Western & Central Europe drought", "region": "Europe", "grp": "Europe", "alert": "orange", "metric": "Rhine low \u00b7 repeat heatwaves", "date": "2026-08-10", "lat": 50.0, "lon": 8.0},
-      {"type": "Flood", "code": "FL", "name": "Kanto record rainfall & flooding", "region": "Japan", "grp": "Asia", "alert": "orange", "metric": "Record rainfall \u00b7 evacuations", "date": "2026-08-14", "lat": 35.6, "lon": 140.1},
-      {"type": "Tropical cyclone", "code": "TC", "name": "Hurricane Lala", "region": "Central Pacific", "grp": "Americas", "alert": "orange", "metric": "~65 mph \u00b7 nearing Hawaii", "date": "2026-08-17", "lat": 20.4, "lon": -164.3}
+    "intro": "A live register of high-impact weather worldwide — winter storms, floods, severe outbreaks, cold and the record El Niño driving them — each placed on the map and ranked by alert level. December's board is a winter one, steered by the peak Super El Niño.",
+    "asOf": "10 Dec 2026",
+    "note": "Seeded snapshot of major active events, web-verified to 5–19 Aug 2026. Alert levels here are indicative, assigned from cited severity; running <code>fetch_events.py</code> replaces this list with the live GDACS feed and its official green / orange / red levels. Sources: GDACS, EFFIS (Europe), NIFC (US), national disaster authorities.",
+    "regions": [
+      "All",
+      "Americas",
+      "Europe",
+      "Asia",
+      "Africa",
+      "Oceania"
     ],
-    "inference": "Mid-August 2026 is defined by fire and water. Wildfire is the dominant hazard on two continents at once \u2014 the US Northwest at Preparedness Level 5, and a record Mediterranean season (Spain and France both at national records, EFFIS well above its 20-year average). The wet signal runs through South and East Asia, where the Indian and Pakistani monsoons are the deadliest active events. Europe carries both fire and a slow-onset drought; the tropics are quiet, with Hurricane Lala the only significant system. The registry lengthens once the live GDACS feed is wired in \u2014 this snapshot captures the current headline events."
+    "rows": [
+      {
+        "type": "Climate driver",
+        "code": "EN",
+        "name": "Record El Niño (Super, at peak)",
+        "region": "Equatorial Pacific",
+        "grp": "Americas",
+        "alert": "red",
+        "metric": "Niño 3.4 +3.68°C · strongest since 1950"
+      },
+      {
+        "type": "Flood",
+        "code": "FL",
+        "name": "Southern California flooding (Dec storm complex)",
+        "region": "United States",
+        "grp": "Americas",
+        "alert": "red",
+        "metric": "Deadly flash flooding · Dec 1 · El Niño jet"
+      },
+      {
+        "type": "Severe",
+        "code": "SV",
+        "name": "Southern US cool-season tornado outbreak",
+        "region": "United States",
+        "grp": "Americas",
+        "alert": "orange",
+        "metric": "Oklahoma record December · 235 Dec warnings (most since 2021)"
+      },
+      {
+        "type": "Winter storm",
+        "code": "WS",
+        "name": "US winter storm track (South & East)",
+        "region": "United States",
+        "grp": "Americas",
+        "alert": "orange",
+        "metric": "Active southern storm track · ice & snow risk"
+      },
+      {
+        "type": "Windstorm",
+        "code": "WD",
+        "name": "European windstorm season (Storm Talia and successors)",
+        "region": "Europe",
+        "grp": "Europe",
+        "alert": "orange",
+        "metric": "Atlantic storms · damaging gusts, snow"
+      },
+      {
+        "type": "Cold / blocking",
+        "code": "CB",
+        "name": "European cold start under early SSW",
+        "region": "Europe",
+        "grp": "Europe",
+        "alert": "orange",
+        "metric": "Earliest major sudden stratospheric warming on record · blocking"
+      },
+      {
+        "type": "Heat / fire",
+        "code": "HF",
+        "name": "Australia heat & bushfire watch (SH summer)",
+        "region": "Australia",
+        "grp": "Oceania",
+        "alert": "gold",
+        "metric": "El Niño summer · hot, dry; +IOD fading"
+      },
+      {
+        "type": "Wildfire",
+        "code": "WF",
+        "name": "US wildfire season closed — decade-high acreage",
+        "region": "United States",
+        "grp": "Americas",
+        "alert": "gold",
+        "metric": "~8.3M acres · 52,253 fires (final 2026)"
+      }
+    ],
+    "inference": "December's register is a winter multi-hazard set with a single author. The record El Niño sits at the top because it is driving most of what sits below it: the southward Pacific jet that flooded Southern California and lit a rare December severe outbreak across the southern Plains, and the storm track now firing on both sides of the Atlantic. The one event fighting the El Niño script is Europe's cold start — an early stratospheric warming overriding the mild signal. The summer's fire and flood emergencies have closed (the US wildfire year ending at a decade-high ~8.3M acres); water, wind and cold are the live hazards now."
   }
 }
