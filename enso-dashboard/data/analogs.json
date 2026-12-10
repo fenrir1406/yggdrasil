@@ -1,67 +1,67 @@
 {
   "analogs": [
     {
-      "year": "1997",
-      "sim": 88,
-      "enso": "Super El Niño",
-      "peak": "+2.4°C",
-      "monsoon": "Normal",
-      "lpa": "102%",
-      "monClass": "neutral",
-      "note": "Strong ocean signal + negative IOD offset → normal monsoon despite Super event."
-    },
-    {
       "year": "2015",
-      "sim": 84,
+      "sim": 90,
       "enso": "Super El Niño",
       "peak": "+2.6°C",
       "monsoon": "Below normal",
       "lpa": "86%",
       "monClass": "gold",
-      "note": "Closest ocean-heat analog. Moderate drought; coupling locked in fully."
+      "note": "Prior ONI record (+2.6°C), now being surpassed. Closest outcome analog: below-normal monsoon."
+    },
+    {
+      "year": "1997",
+      "sim": 86,
+      "enso": "Super El Niño",
+      "peak": "+2.4°C",
+      "monsoon": "Normal",
+      "lpa": "102%",
+      "monClass": "neutral",
+      "note": "+IOD offset produced a normal monsoon despite a Super event — the partial-offset template 2026 half-repeated."
+    },
+    {
+      "year": "1982",
+      "sim": 83,
+      "enso": "Super El Niño",
+      "peak": "+2.2°C",
+      "monsoon": "Deficient",
+      "lpa": "87%",
+      "monClass": "warm",
+      "note": "RONI record-holder pre-2026; drought-class Indian monsoon. The relative-index benchmark 2026 is challenging."
     },
     {
       "year": "2023",
-      "sim": 81,
-      "enso": "Strong (faded)",
+      "sim": 74,
+      "enso": "Strong",
       "peak": "+2.0°C",
       "monsoon": "Below normal",
       "lpa": "94%",
       "monClass": "gold",
-      "note": "Coupling analog — peaked then faded fast. The cautionary precedent for 2026."
+      "note": "The spring's peak-and-fade worry — did not materialise; 2026 coupled and intensified instead."
     },
     {
       "year": "2006",
-      "sim": 74,
+      "sim": 62,
       "enso": "Weak El Niño",
       "peak": "+0.9°C",
       "monsoon": "Normal",
       "lpa": "100%",
       "monClass": "neutral",
-      "note": "Subsurface heat present but coupling stalled; event underperformed."
+      "note": "Weak-event analog, now a poor match for a record Super El Niño."
     },
     {
-      "year": "2018",
-      "sim": 71,
-      "enso": "Weak El Niño",
-      "peak": "+0.9°C",
-      "monsoon": "Below normal",
-      "lpa": "91%",
-      "monClass": "gold",
-      "note": "Slow developer; weak coupling produced a low-amplitude event."
-    },
-    {
-      "year": "2014",
-      "sim": 68,
-      "enso": "Deferred",
-      "peak": "+0.7°C",
-      "monsoon": "Below normal",
-      "lpa": "88%",
-      "monClass": "gold",
-      "note": "Big subsurface heat discharged by a June easterly burst; Super deferred to 2015."
+      "year": "1972",
+      "sim": 60,
+      "enso": "Strong El Niño",
+      "peak": "+2.1°C",
+      "monsoon": "Deficient",
+      "lpa": "76%",
+      "monClass": "warm",
+      "note": "Classic strong El Niño drought year — the downside precedent for Indian monsoon under a big event."
     }
   ],
-  "analogInference": "The analog set splits cleanly into two stories. On the ocean signal — subsurface heat and the Niño 3.4 trajectory — 2026 most resembles 1997 and 2015, the two sustained Super events. On the coupling signal — SOI and trade winds — it resembles 2023, which peaked and faded. The dashboard cannot resolve which story wins; that is precisely what the June–July atmospheric data will decide. The honest read: extraordinary ocean potential, unproven atmospheric follow-through. Weight 1997/2015 if coupling locks in, 2023 if it does not.",
+  "analogInference": "The spring's open question — would the atmosphere couple, or would 2026 peak-and-fade like 2023 — has resolved decisively: coupling locked in and the event intensified to a record. 2026 now has no true peer. Its closest analogs are the Super events it is surpassing — 2015 on the conventional ONI (whose +2.6°C record 2026 is beating) and 1982-83 on the relative RONI (the historic bar it has a ~60% chance of clearing). On the Indian monsoon the outcome tracked 2015 and 1982 more than 1997: a below-normal season (~13% deficit), because the positive IOD offset that saved 1997 was only partial this year. The honest read: this is a record event being measured against the great ones, and on India it delivered the below-normal monsoon those events warned of.",
   "sources": [
     {
       "name": "NOAA CPC",
@@ -118,55 +118,6 @@
       "freq": "Real-time",
       "rel": "High",
       "url": "https://www.pmel.noaa.gov/elnino/"
-    },
-    {
-      "name": "NOAA PSL Climate Indices",
-      "rel": "High",
-      "freq": "Daily + monthly",
-      "desc": "Teleconnection and ocean indices in one place — NAO, AO, PNA, EA/WR, PDO, QBO, SOI, MEI, Niño regions, Indian-monsoon indices — many daily and back to 1948. The bridge from ENSO to actual circulation.",
-      "url": "https://psl.noaa.gov/data/climateindices/list/"
-    },
-    {
-      "name": "ECMWF European Weather Regimes",
-      "rel": "High",
-      "freq": "Daily",
-      "desc": "Evolution of the Euro-Atlantic circulation regimes (+NAO, −NAO, blocking, Atlantic ridge). More analytically useful for a UK/Europe read than a raw temperature forecast.",
-      "url": "https://charts.ecmwf.int/"
-    },
-    {
-      "name": "Climate Reanalyzer",
-      "rel": "High",
-      "freq": "Daily",
-      "desc": "Daily global SST anomalies, Niño 3.4, 500-hPa heights and jet maps — the fastest way to see the physical structure of an ongoing event rather than a single index.",
-      "url": "https://climatereanalyzer.org/"
-    },
-    {
-      "name": "Copernicus C3S",
-      "rel": "High",
-      "freq": "Monthly + seasonal",
-      "desc": "ERA5 reanalysis and European climate monitoring — the continuous historical record needed to say how unusual an anomaly is against the 1950–present distribution.",
-      "url": "https://climate.copernicus.eu/"
-    },
-    {
-      "name": "Met Office (UK)",
-      "rel": "High",
-      "freq": "Monthly + event",
-      "desc": "UK climate monitoring, the NAO seasonal driver outlook, and rapid attribution studies estimating how warming shifted an event's probability.",
-      "url": "https://www.metoffice.gov.uk/research/climate/climate-monitoring"
-    },
-    {
-      "name": "McNoldy RONI archive",
-      "rel": "High",
-      "freq": "Monthly",
-      "desc": "Relative ONI monthly and seasonal values back to 1850, following CPC methodology — the source for locking exact historical RONI figures behind the Baseline & Rulers view.",
-      "url": "https://bmcnoldy.earth.miami.edu/tropics/roni/"
-    },
-    {
-      "name": "World Weather Attribution",
-      "rel": "Medium–High",
-      "freq": "Event",
-      "desc": "Event-by-event attribution: how much more likely or intense a specific heatwave, drought or flood became because of anthropogenic warming — the climate-change layer of the analysis.",
-      "url": "https://www.worldweatherattribution.org/"
     }
   ]
 }
