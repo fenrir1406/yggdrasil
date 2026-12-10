@@ -1,11 +1,11 @@
 {
   "meta": {
     "asOf": "December 10, 2026",
-    "lastUpdated": "December 10, 2026 (CPC Nov 12 / WMO Dec 3)"
+    "lastUpdated": "December 10, 2026 (CPC Dec 10 / daily Niño 3.4 +3.68°C Dec 8; Oct CPI 6.09%, Nov tracking)"
   },
   "state": {
-    "label": "El Niño Advisory · Strongest on Record",
-    "detail": "El Niño is at or near its peak and is now the strongest on record. The WMO (Dec 3) confirmed it as the strongest El Niño since modern measurements began in 1950; the daily Niño 3.4 anomaly has already broken the 2015 record. SST in the central equatorial Pacific is forecast to average +3.7°C above normal over Dec–Feb, with a near-100% chance of persisting through March 2027.",
+    "label": "El Niño Advisory · Strongest on Record · At Peak",
+    "detail": "El Niño is at its peak and is the strongest on record. The WMO (Dec 3) confirmed it as the strongest since modern measurements began in 1950; the daily Niño 3.4 anomaly reached +3.68°C on December 8 (30-day mean +3.44°C), with ECMWF placing the maximum around December 18–25, possibly beyond +3.5°C. The weekly Niño 3.4 set a record +3.4°C (Nov 25), +0.4°C above 2015's weekly high. Central-Pacific SST is forecast near +3.6–3.7°C over Dec–Feb, with a near-100% chance of persisting through March 2027 before weakening — and a La Niña watch opening for H2 2027.",
     "regimeScore": 98,
     "cyclePhase": 2
   },
@@ -13,32 +13,32 @@
     {
       "label": "ONI",
       "value": "+2.6",
-      "sub": "°C · OND, record-class",
+      "sub": "°C · 3-mo, record",
       "dir": "pos"
     },
     {
       "label": "RONI",
       "value": "+2.5",
-      "sub": "°C · ~historic bar",
+      "sub": "°C · at historic line",
       "dir": "pos"
     },
     {
       "label": "Niño 3.4",
-      "value": "+3.4",
-      "sub": "°C · wk, late Nov",
+      "value": "+3.7",
+      "sub": "°C · daily Dec 8 · peak",
       "dir": "pos"
     },
     {
       "label": "SOI",
       "value": "−20",
-      "sub": "Nov, strongly –",
+      "sub": "Nov · record Darwin MSLP",
       "dir": "pos"
     },
     {
       "label": "Outlook",
       "value": "Record",
-      "sub": "strongest since 1950",
-      "dir": "pos"
+      "dir": "pos",
+      "sub": "strongest since 1950"
     }
   ],
   "cycle": [
@@ -59,5 +59,5 @@
       "sub": "from early 2027"
     }
   ],
-  "narrative": "El Niño has reached record strength. On December 3 the WMO declared it the strongest El Niño since modern records began in 1950, and the daily Niño 3.4 anomaly has broken the November-2015 record (reaching ~3.1°C on a detrended basis against 2015's 2.75°C). The CPC's November 12 discussion logged the November monthly Niño indices at +2.5°C (Niño-3.4), +3.6°C (Niño-3) and +4.4°C (Niño-1+2), with the weekly Niño 3.4 near +3.4°C by late November; the subsurface remains above +10°C at depth. SST in the central equatorial Pacific is forecast to average +3.7°C above normal over Dec–Feb — well beyond the 2015-16 peak of +2.6°C. Two framings coexist and both are true: on the conventional ONI / Niño 3.4 the event is already the strongest on record, while on the stricter relative index (RONI) the CPC gives it a ~60% chance of clearing the +2.5°C historic bar that would beat every event including 1982-83. El Niño is near-certain (~100%) to persist through March 2027, with a >79% chance of staying strong-to-very-strong through JFM 2027, before weakening from early 2027 toward neutral by summer. The positive IOD that co-developed is fading back toward neutral; India's southwest monsoon has already closed ~13% below normal, its worst since 2015. The event is at its peak — the remaining question is the final margin of the record."
+  "narrative": "El Niño has reached record strength and is now at or within days of its peak. The WMO declared it the strongest El Niño since records began in 1950; the daily Niño 3.4 anomaly hit +3.68°C on December 8 (OISST), the weekly index set a record +3.4°C (Nov 25) — +0.4°C above 2015's weekly high — and ECMWF puts the maximum around December 18–25, possibly beyond +3.5°C, the most extreme east-based El Niño on record. CPC's November discussion logged monthly Niño indices of +2.5°C (Niño-3.4), +3.6°C (Niño-3) and +4.4°C (Niño-1+2); the subsurface remains above +10°C at depth. The conventional ONI record is already broken (+2.6°C, past 2015-16's +2.59°C); on the warming-adjusted RONI the outcome is tighter — CPC gives roughly a 60% chance the 3-month RONI clears +2.5°C for OND/NDJ, the bar that would exceed every event since 1950 on the honest index. BOM's relative Niño3.4 (+2.75°C, Dec 6) has already eased from the event's +2.88°C high in late Oct–early Nov, the first sign of the turn. A strong positive IOD, the monsoon's partial rescue, is now in decline. From here the event holds strong-to-very-strong through JFM 2027 (>79%), then weakens — and because strong El Niños are usually followed by La Niña, a cool phase for H2 2027 is the next watch. The record question is effectively settled on ONI; only the RONI margin is still being written."
 }
