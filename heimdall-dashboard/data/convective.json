@@ -1,7 +1,7 @@
 {
   "convective": {
-    "intro": "Each hazard shows its 2026 pace two ways — the cumulative running total against the climatological envelope, and monthly counts against the day-of-year average to expose seasonality. The stat block ranks current activity against history: a percentile and the deviation from the median.",
-    "note": "Tornadoes are the fully-sourced tab: the 2026 line is SPC preliminary reports (to 12 Aug); the median and 10–90 / 25–75 bands are EXACT day-of-year percentiles computed from the SPC WCM daily database over 2013–22 (10 complete years, each tornado counted once). All-severe / Wind / Hail remain climatological envelopes with the 2026 line indexed to verified anchors. Run build_convective.py to refresh the tornado window to the trailing decade and to promote Wind/Hail/All to exact percentiles.",
+    "intro": "Each hazard shows its 2026 pace two ways — the cumulative running total against the climatological envelope, and monthly counts against the day-of-year average. With the year essentially complete, the tornado panel now reads as a full-season record: a busy year by preliminary reports, defined at the end by an El Niño-charged December in the South.",
+    "note": "Tornadoes are the fully-sourced tab: the 2026 line is SPC preliminary reports (~1,554 through Dec 5, essentially year-complete; the Aug–Dec points between the mid-Aug and early-Dec anchors are interpolated and flagged). Median and 10–90 / 25–75 bands are EXACT day-of-year percentiles from the SPC WCM database over 2013–22. All-severe / Wind / Hail remain climatological envelopes indexed to verified anchors. NOTE: preliminary reports overcount confirmed tornadoes (~1,100–1,285 confirmed in 2026); the 2026 line and the WCM climatology are therefore not like-for-like. Run build_convective.py to refresh.",
     "tabs": [
       {
         "id": "tornado",
@@ -45,10 +45,10 @@
           1167,
           1302,
           1350,
-          null,
-          null,
-          null,
-          null
+          1385,
+          1430,
+          1460,
+          1554
         ],
         "p10": [
           15,
@@ -107,10 +107,10 @@
           1546
         ],
         "medianLabel": "10-yr median (2016–25)",
-        "currentLabel": "2026 (prelim)",
+        "currentLabel": "2026 (prelim, ~year-end)",
         "iqrLabel": "25–75th pct (IQR)",
         "decileLabel": "10–90th pct",
-        "inference": "Against the 2013–22 decade, 2026 is running near the top of the same-date range — about +60% above the 10-year median on a preliminary basis — the third straight very active year after 2023 and 2024. The pace is broadly above median across spring, and driven by an exceptional June (399 vs a ~135 median), while May was the one quiet month (173 vs ~249). Two caveats temper the percentile: 2026 counts are preliminary (final revisions typically trim ~10–15%), and this baseline predates the hyperactive 2023–25, so refreshing to the trailing decade would raise the bar. The robust, window-independent signal is the seasonality — a June-dominated, front-loaded year rather than the May-peaking climatological norm.",
+        "inference": "2026 finished very active on preliminary reports — about 1,554 through early December, near the top of the same-date 2013–22 range and the third straight busy year after 2023–24 — though on confirmed tornadoes (~1,100–1,285) it was closer to average, the gap being the usual preliminary overcount. The standout is seasonality: after a quiet autumn, a record El Niño drove a cool-season December surge across the southern US — Oklahoma broke its record for December tornadoes and the nation logged its most December tornado warnings since 2021 — the classic El Niño southern-storm-track signature, the same jet behind this month's southern flooding.",
         "monthly": {
           "labels": [
             "Jan",
