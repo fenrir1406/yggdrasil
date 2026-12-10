@@ -68,18 +68,22 @@
     "nino34": {
       "desc": "Niño 3.4 SST anomaly. The weekly index reached ~+3.4°C by late November and the daily anomaly broke the 2015 record (~+3.1°C detrended). November monthly: Niño-3.4 +2.5°C, Niño-3 +3.6°C, Niño-1+2 +4.4°C.",
       "labels": [
+        "AMJ",
+        "Jul mo",
         "Aug mo",
-        "JAS",
         "Sep mo",
+        "Oct mo",
         "Nov mo",
-        "wk lateNov"
+        "Dec (daily)"
       ],
       "values": [
+        0.98,
+        1.4,
         2.52,
-        2.46,
-        2.84,
-        2.5,
-        3.4
+        2.9,
+        3.3,
+        3.2,
+        3.68
       ],
       "mom3": "+0.6°C",
       "mom6": "+1.9°C",
@@ -95,7 +99,7 @@
           "t": "Very strong +2.0"
         }
       ],
-      "inference": "The weekly Niño 3.4 near +3.4°C and the record-breaking daily anomaly put 2026 in a class of its own — the Dec–Feb forecast average of +3.7°C would sit roughly 1°C above the 2015-16 record. The structure is intensely east-weighted: Niño-1+2 at +4.4°C and Niño-3 at +3.6°C mark extraordinary eastern-Pacific warmth. This is the chart that defines the event; it is now at or near its peak, with weakening expected to begin early in 2027."
+      "inference": "The climb has topped out at a record. Niño 3.4 ran from +2.52°C (August monthly) to a record daily +3.68°C on December 8, with the weekly index setting an all-time weekly high of +3.4°C (Nov 25, +0.4°C above 2015). ECMWF places the peak around December 18–25, possibly beyond +3.5°C. The relative (RONI/BOM) index has already eased from its late-Oct–early-Nov high, the first hint of the turn; the conventional ONI record (+2.59°C, 2015-16) is already surpassed."
     },
     "subsurface": {
       "desc": "Warm Water Volume anomaly — the subsurface heat reservoir fuelling surface warming. CPC (Nov 12) and WMO (Dec 3): subsurface temperatures above +10°C at depth, more than +8°C above average in parts of the equatorial Pacific.",
@@ -150,19 +154,19 @@
           "t": "0"
         }
       ],
-      "inference": "Ocean–atmosphere coupling is at full strength and has carried the event to its record peak. The SOI has held around −20 with the equatorial SOI significantly negative, enhanced convection sits over the central-to-eastern Pacific, and suppression persists over Indonesia. This mature Bjerknes feedback is what distinguishes a record super event from a false start — and it will only relax as the ocean itself begins to cool from early 2027."
+      "inference": "Coupling stayed emphatic through the peak — November set a record-high mean sea-level pressure at Darwin, the atmospheric signature of an extreme El Niño, with the SOI deeply negative and trade winds weak. MEI.v2 held in record territory. The Bjerknes feedback is fully engaged; the system is now poised at its maximum before the expected decline into 2027."
     }
   },
   "scores": {
     "regime": {
       "name": "ENSO Regime Score",
-      "value": 98,
-      "interp": "Record strength. WMO (Dec 3): strongest El Niño since 1950; daily Niño 3.4 has broken the 2015 record. At or near peak.",
+      "value": 97,
+      "interp": "Record and at peak. Daily Niño 3.4 +3.68°C (Dec 8), the strongest El Niño since 1950 per the WMO; the conventional ONI record is broken and the event is forecast to crest around Dec 18–25 before weakening.",
       "color": "#e25c4a"
     },
     "coupling": {
       "name": "Atmospheric Coupling",
-      "value": 94,
+      "value": 93,
       "interp": "At full strength. SOI around −20, Walker circulation strongly weakened; the coupling that carried the event to a record peak.",
       "color": "#e25c4a"
     }
