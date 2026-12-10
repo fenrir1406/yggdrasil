@@ -8,12 +8,12 @@
     "intensity": [
       {
         "label": "Historic (≥+2.5°C RONI)",
-        "pct": 83,
+        "pct": 60,
         "color": "#6d28d9"
       },
       {
         "label": "Very strong (≥+2.0°C)",
-        "pct": 14,
+        "pct": 38,
         "color": "#9b7bd4"
       },
       {
@@ -23,7 +23,7 @@
       },
       {
         "label": "Moderate or less (<+1.5)",
-        "pct": 1,
+        "pct": 0,
         "color": "#e0992f"
       }
     ],
@@ -32,48 +32,47 @@
         "name": "NOAA CPC",
         "outlook": "El Niño Advisory",
         "prob": "100%",
-        "peak": "83% historic (≥+2.5 RONI)",
-        "dur": ">83% strong–v.strong to JFM'27",
+        "peak": "~60% historic (RONI); record on ONI",
+        "dur": ">79% strong–v.strong to JFM'27",
         "conf": "Very High"
       },
       {
-        "name": "IRI/CCSR",
-        "outlook": "All 27 models v.strong",
-        "prob": "100%",
-        "peak": "Peak ~+3.5°C OND–NDJ",
-        "dur": "El Niño 100% OND→MAM'27",
+        "name": "WMO",
+        "outlook": "Strongest on record",
+        "prob": "~100%",
+        "peak": "Record since 1950",
+        "dur": "~100% persists to Mar'27",
         "conf": "Very High"
       },
       {
         "name": "ECMWF",
-        "outlook": "Record-challenging",
+        "outlook": "Record event",
         "prob": "~100%",
-        "peak": "Super (>+3.5°C)",
-        "dur": "Peak OND–NDJ",
+        "peak": "Dec–Feb SST ~+3.7°C",
+        "dur": "Peak NDJ, weakens early '27",
         "conf": "Very High"
       },
       {
         "name": "NCEP CFSv2",
-        "outlook": "Near record",
+        "outlook": "Record",
         "prob": "~100%",
-        "peak": ">+3°C",
+        "peak": ">+3.5°C",
         "dur": "Weakens into spring 2027",
         "conf": "High"
       },
       {
-        "name": "Dyn. + stat.",
-        "outlook": "~10 models ≥+3.5°C",
-        "prob": "100%",
-        "peak": "Very Strong+",
-        "dur": "Strong-mod thru MAM'27",
-        "conf": "Very High"
+        "name": "BoM (Aus)",
+        "outlook": "Rel. Niño3.4 +2.88",
+        "prob": "~100%",
+        "peak": "Very strong+",
+        "dur": "Easing from early 2027",
+        "conf": "High"
       }
     ],
-    "consensusInference": "The CPC's October 8 outlook lifted the historic-event probability to 83% (from 75% in September and 69% in August): an 83% chance the 3-month RONI reaches ≥+2.5°C during Oct–Dec, exceeding every El Niño since 1950, with 70% for Nov–Jan. IRI's mid-October plume is unanimous — all 27 models forecast very strong from OND through DJF, the multimodel average peaks near +3.5°C, and about 10 models reach or exceed +3.5°C, beyond IRI's highest category. El Niño probability is 100% from OND 2026 through MAM 2027. The forecast has converged completely; the only remaining question is the size of the record, with 2015-16's +2.6°C ONI peak the mark to beat.",
+    "consensusInference": "The forecast has resolved to a record. The WMO declared 2026 the strongest El Niño since 1950 on December 3, and the Dec–Feb central-Pacific SST is forecast near +3.7°C, roughly 1°C above the 2015-16 peak. The one nuance worth stating precisely: on the conventional ONI the record is being broken outright, while on the stricter relative index (RONI) the CPC gives a ~60% chance of clearing the +2.5°C historic bar — down from 83% in October, reflecting how the warming background raises the bar. Either way the event is near-certain to persist through March 2027 (>79% strong-to-very-strong through JFM), peaks around NDJ, and begins weakening early in 2027. The debate is no longer whether there is a record, only its final margin on each index.",
     "timeline": {
       "labels": [
-        "OND'26",
-        "NDJ",
+        "NDJ'26",
         "DJF",
         "JFM'27",
         "FMA",
@@ -83,23 +82,24 @@
         "JJA",
         "JAS",
         "ASO",
-        "SON"
+        "SON",
+        "OND"
       ],
       "values": [
         100,
         100,
         100,
         100,
-        100,
-        100,
+        99,
         92,
         60,
         37,
         25,
-        20,
-        18
+        18,
+        15,
+        12
       ],
-      "inference": "These are official IRI probabilities that El Niño is present in each 3-month season, not its strength. El Niño probability is 100% from OND 2026 through MAM 2027, then 92% (AMJ), 60% (MJJ) and 37% (JJA 2027, when ENSO-neutral becomes most likely at 51%). The decline through spring–summer 2027 is the expected end-of-event decay, consistent with strong events weakening rapidly after peak — not a weakening now. Strength is at its ceiling (83% historic). Both hold: near-certain through the 2026–27 winter, projected to peak near +3.5°C, and expected to fade to neutral by mid-2027."
+      "inference": "These are probabilities that El Niño is present in each 3-month season, not its strength. El Niño is near-certain (100%) from NDJ 2026 through FMA 2027, then 92% (AMJ) and 60% (MJJ 2027), decaying to neutral by summer 2027 (37% El Niño in JJA, when neutral becomes most likely). The decline through spring–summer 2027 is the expected post-peak decay — the event is at its maximum now and weakens from early 2027, consistent with strong events fading rapidly after peak. Strength is at its ceiling (record on ONI, ~60% historic on RONI). The event has peaked; this curve traces its wind-down."
     }
   }
 }
