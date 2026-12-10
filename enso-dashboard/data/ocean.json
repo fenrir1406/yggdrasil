@@ -3,22 +3,22 @@
     "oni": {
       "desc": "The Oceanic Niño Index — 3-month running mean of Niño 3.4 SST anomalies, the official ENSO yardstick. +0.5°C sustained = El Niño; +2.0°C = very strong.",
       "labels": [
-        "Jan'26",
-        "Mar",
+        "Mar'26",
         "AMJ",
         "MJJ",
         "JJA-1",
         "JJA",
-        "JAS"
+        "JAS",
+        "OND"
       ],
       "values": [
-        -0.1,
         0.1,
         0.48,
         0.98,
         1.55,
         2.03,
-        2.46
+        2.46,
+        2.6
       ],
       "thr": [
         {
@@ -32,57 +32,57 @@
           "t": "Very strong +2.0"
         }
       ],
-      "inference": "The ONI (3-month mean) reached roughly +2.46°C for JAS 2026 on IRI's reckoning and is still climbing toward the autumn–winter peak — a trajectory steeper than 1997 or 2015 at the equivalent stage, and now firmly in very-strong territory months before the maximum. Because it is a 3-month mean it lags the weekly Niño 3.4 (which hit +3.3°C on October 14), so the official index will keep rising. The question is no longer whether this is a major event but whether it sets an outright record."
+      "inference": "The ONI (3-month mean) has reached record-class territory near +2.6°C for OND — at or above the 2015-16 record peak — and the NDJ/DJF value is forecast higher still as the Dec–Feb Niño 3.4 averages near +3.7°C. On this conventional index the 2026 event is the strongest since 1950, confirmed by the WMO on December 3. The index is now at or near its peak; the only open question is the final margin over 2015-16."
     },
     "roni": {
       "desc": "The Relative ONI strips out the tropical ocean's background warming. CPC now frames the historic-event threshold in RONI terms: ≥+2.5°C on the 3-month RONI would exceed any event since 1950.",
       "labels": [
-        "Jan'26",
-        "Mar",
+        "Mar'26",
         "AMJ",
         "MJJ",
         "JJA-1",
         "JJA",
-        "JAS"
+        "JAS",
+        "OND"
       ],
       "oni": [
-        -0.1,
         0.1,
         0.48,
         0.98,
         1.55,
         2.03,
-        2.46
+        2.46,
+        2.6
       ],
       "roni": [
-        0.05,
         0.3,
         0.7,
         1.3,
         1.9,
         2.3,
-        2.6
+        2.5,
+        2.5
       ],
-      "inference": "RONI is the index that settles the record question, and CPC has sharpened it: an 83% chance the 3-month RONI reaches ≥+2.5°C during Oct–Dec (up from 75% in September), which would exceed every El Niño back to 1950, with 54% for Sep–Nov and 70% for Nov–Jan. The relative index is running at or above the traditional ONI — a sign of how strong the Niño signal is against the already-warm baseline. Both indices are climbing steeply together; the debate is only how far above +2.5°C RONI the peak reaches."
+      "inference": "RONI is where the record is genuinely contested. On the conventional ONI the event is already the strongest on record, but RONI nets out the warming tropical background, and on that stricter basis the CPC (Nov 12) gives a ~60% chance the 3-month RONI clears +2.5°C — the bar that would exceed every event including 1982-83 — down from 83% in October as the final push narrowed. BoM's relative Niño 3.4 was about +2.88°C in late November. So 2026 is unambiguously record-breaking on ONI, and better-than-even to also be historic on RONI."
     },
     "nino34": {
-      "desc": "Niño 3.4 SST anomaly. The JAS seasonal was +2.46°C; the weekly index centred on October 14 reached +3.3°C. Eastern-basin Niño-1+2 hit +3.9°C and Niño-3 +3.0°C (September monthly).",
+      "desc": "Niño 3.4 SST anomaly. The weekly index reached ~+3.4°C by late November and the daily anomaly broke the 2015 record (~+3.1°C detrended). November monthly: Niño-3.4 +2.5°C, Niño-3 +3.6°C, Niño-1+2 +4.4°C.",
       "labels": [
-        "Jun mo",
-        "Jul mo",
         "Aug mo",
         "JAS",
-        "wk Oct14"
+        "Sep mo",
+        "Nov mo",
+        "wk lateNov"
       ],
       "values": [
-        1.55,
-        1.4,
         2.52,
         2.46,
-        3.3
+        2.84,
+        2.5,
+        3.4
       ],
-      "mom3": "+0.8°C",
-      "mom6": "+2.3°C",
+      "mom3": "+0.6°C",
+      "mom6": "+1.9°C",
       "thr": [
         {
           "y": 0.5,
@@ -95,10 +95,10 @@
           "t": "Very strong +2.0"
         }
       ],
-      "inference": "The weekly Niño 3.4 reached +3.3°C by mid-October and the IRI multimodel average projects a peak near +3.5°C in OND–NDJ, with about 10 of 27 models at or above +3.5°C — beyond IRI's highest defined category. The structure is intensely east-weighted: Niño-1+2 at +3.9°C and Niño-3 at +3.0°C mark extraordinary eastern-Pacific and South-American-coast warmth, the signature of the most intense events (1982-83, 1997-98). This is the chart driving the record conversation."
+      "inference": "The weekly Niño 3.4 near +3.4°C and the record-breaking daily anomaly put 2026 in a class of its own — the Dec–Feb forecast average of +3.7°C would sit roughly 1°C above the 2015-16 record. The structure is intensely east-weighted: Niño-1+2 at +4.4°C and Niño-3 at +3.6°C mark extraordinary eastern-Pacific warmth. This is the chart that defines the event; it is now at or near its peak, with weakening expected to begin early in 2027."
     },
     "subsurface": {
-      "desc": "Warm Water Volume anomaly — the subsurface heat reservoir fuelling surface warming. CPC (Oct 8): the equatorial subsurface index (180°–100°W) is well above average, reflecting a deeper-than-average thermocline.",
+      "desc": "Warm Water Volume anomaly — the subsurface heat reservoir fuelling surface warming. CPC (Nov 12) and WMO (Dec 3): subsurface temperatures above +10°C at depth, more than +8°C above average in parts of the equatorial Pacific.",
       "labels": [
         "Sep'25",
         "Nov",
@@ -118,30 +118,30 @@
         2.2
       ],
       "meter": 92,
-      "inference": "The subsurface reservoir remains well above average with a deeper-than-average thermocline, continuing to feed the surface as the event approaches its peak. The eastern-Pacific warmth has if anything deepened since September. With no sign of premature discharge, the reservoir still supports further surface warming through the OND–NDJ maximum — the physical basis for the near-+3.5°C peak the models project."
+      "inference": "The subsurface reservoir remains exceptional — above +10°C at depth in the eastern Pacific and more than +8°C above average across parts of the equatorial Pacific — and is still supporting the surface at the peak. As the event tops out, the reservoir is expected to begin discharging through early 2027, the mechanism by which the surface anomalies will eventually relax from their record levels."
     },
     "atmosphere": {
-      "desc": "The Southern Oscillation Index and low-level winds confirm coupling. The SOI reached −21.4 in September and −18.6 on the latest 30-day value (through Oct 17); the traditional and equatorial SOI remain significantly negative.",
+      "desc": "The Southern Oscillation Index and low-level winds confirm coupling. The traditional and equatorial SOI have been significantly negative through the autumn (around −20), marking a strongly weakened Walker circulation.",
       "labels": [
-        "May'26",
-        "Jun",
-        "Aug",
+        "Aug'26",
         "Sep",
-        "30-day"
+        "Oct",
+        "Nov",
+        "latest"
       ],
       "soi": [
-        -15,
-        -18,
         -14.6,
         -21.4,
-        -18.6
+        -18.6,
+        -20,
+        -20
       ],
       "tradewind": [
-        -7,
-        -10,
         -12,
         -14,
-        -15
+        -15,
+        -15,
+        -16
       ],
       "thr": [
         {
@@ -150,20 +150,20 @@
           "t": "0"
         }
       ],
-      "inference": "Ocean–atmosphere coupling is firmly established and deeply negative. The SOI was −21.4 in September and −18.6 on the latest 30-day value — a pronounced, sustained weakening of the Walker circulation. Enhanced convection spans the central-to-eastern Pacific while suppression persists over Indonesia; low-level westerlies extend across the basin. This is a mature, self-reinforcing Bjerknes feedback carrying the event into its peak with no hint of decoupling."
+      "inference": "Ocean–atmosphere coupling is at full strength and has carried the event to its record peak. The SOI has held around −20 with the equatorial SOI significantly negative, enhanced convection sits over the central-to-eastern Pacific, and suppression persists over Indonesia. This mature Bjerknes feedback is what distinguishes a record super event from a false start — and it will only relax as the ocean itself begins to cool from early 2027."
     }
   },
   "scores": {
     "regime": {
       "name": "ENSO Regime Score",
-      "value": 96,
-      "interp": "Very strong and all but certainly historic. CPC: 83% chance of exceeding any event since 1950 on RONI; multimodel peak near +3.5°C.",
+      "value": 98,
+      "interp": "Record strength. WMO (Dec 3): strongest El Niño since 1950; daily Niño 3.4 has broken the 2015 record. At or near peak.",
       "color": "#e25c4a"
     },
     "coupling": {
       "name": "Atmospheric Coupling",
-      "value": 93,
-      "interp": "Firmly established. SOI near −21 (Sep), Walker circulation markedly weakened; coupling carrying the event into its OND–NDJ peak.",
+      "value": 94,
+      "interp": "At full strength. SOI around −20, Walker circulation strongly weakened; the coupling that carried the event to a record peak.",
       "color": "#e25c4a"
     }
   }
