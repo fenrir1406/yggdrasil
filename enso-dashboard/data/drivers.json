@@ -1,26 +1,66 @@
 {
   "drivers": {
-    "intro": "ENSO is one node near the top of a longer chain: ocean state drives tropical convection, convection sets the jet, the jet decides where heat and rain land. This board tracks the seasonal drivers that matter now — each with its current sourced value, its phase, and its push on the Indian monsoon and Europe. Winter-dominant modes (NAO, AO) are seasonally muted in August and become the story from autumn.",
+    "intro": "ENSO is one node near the top of a longer chain: ocean state drives tropical convection, convection sets the jet, the jet decides where heat and rain land. As of mid-December the El Niño node is at a record peak, the Indian-monsoon drivers are the closed-season story, and the live action has moved north to the Euro-Atlantic winter — where the stratosphere, not the tropics, is now setting the pattern.",
     "cards": [
-      {"name": "El Niño (ENSO)", "value": "RONI +1.0 · Niño 3.4 +2.6", "phase": "Very Strong", "cls": "hot",
-       "read": "The dominant driver. Suppresses Indian monsoon convection, skews India hot and dry, and forces the whole downstream chain. Peaking Oct–Dec."},
-      {"name": "Indian Ocean Dipole", "value": "+0.41°C (9 Aug)", "phase": "Neutral → +IOD forecast", "cls": "warm",
-       "read": "Neutral now but at the +0.4 threshold a third week running; models favour a positive IOD by SH spring. A +IOD is the counterweight that rescued the 1997 monsoon from a monster El Niño — the swing variable for 2026."},
-      {"name": "Southern Oscillation Index", "value": "−2.4 (Jul · ~2σ)", "phase": "Strongly Negative", "cls": "hot",
-       "read": "The atmosphere is fully coupled to the warm Pacific — near two standard deviations negative. Confirms a mature, self-reinforcing El Niño rather than an ocean-only warm blip."},
-      {"name": "Madden–Julian Oscillation", "value": "Phase 6 · amp >1", "phase": "Western Pacific", "cls": "cool",
-       "read": "Currently over the Western Pacific, constructively interfering with El Niño. Not enhancing convection over the Bay of Bengal or Arabian Sea this fortnight — no intraseasonal boost to the monsoon right now."},
-      {"name": "MEI.v2 (Multivariate)", "value": "+2.41 (Jun–Jul)", "phase": "Record", "cls": "hot",
-       "read": "The highest June–July value in the record back to 1979. Folds SST, pressure, winds and cloudiness into one number — the multivariate confirmation that ocean and atmosphere are jointly extreme."},
-      {"name": "NAO / AO", "value": "Summer lull", "phase": "Muted", "cls": "idle",
-       "read": "Winter-dominant modes, weak and noisy in August. The European summer is being run by blocking, not the NAO. These become the key Europe and India winter-teleconnection signals from October — one to pull onto the board then."}
+      {
+        "name": "El Niño (ENSO)",
+        "value": "Niño 3.4 +3.68 (daily) · ONI +2.6",
+        "phase": "Record · at peak",
+        "cls": "hot",
+        "read": "The strongest El Niño since 1950 (WMO, Dec 3), cresting around Dec 18–25 on ECMWF. The conventional ONI record is already broken; on RONI it sits right at the +2.5°C since-1950 line."
+      },
+      {
+        "name": "Indian Ocean Dipole",
+        "value": "Positive · now declining",
+        "phase": "Fading into summer",
+        "cls": "gold",
+        "read": "The strong +IOD that was the monsoon's partial rescue is now in decline (BOM). It arrived too late to fully offset the record El Niño — the season still closed ~13% below normal — and fades into the austral summer."
+      },
+      {
+        "name": "Southern Oscillation Index",
+        "value": "−20 · record Darwin MSLP",
+        "phase": "Deeply Negative",
+        "cls": "hot",
+        "read": "November set a record-high mean sea-level pressure at Darwin — the atmospheric fingerprint of an extreme El Niño. Coupling held firm right through the peak; no sign of premature decay."
+      },
+      {
+        "name": "Madden–Julian Oscillation",
+        "value": "Secondary at peak",
+        "phase": "Low-frequency base dominates",
+        "cls": "neutral",
+        "read": "At a record low-frequency El Niño peak the intraseasonal MJO signal is largely overwhelmed by the base state; it is not the swing factor it was mid-year, when it briefly enhanced convection over the Bay of Bengal."
+      },
+      {
+        "name": "MEI.v2 (Multivariate)",
+        "value": "Record territory (+2.54 Jul–Aug)",
+        "phase": "Record",
+        "cls": "hot",
+        "read": "The multivariate index held at record levels through the autumn — the highest in the 1979-on record — confirming ocean and atmosphere are jointly, not just superficially, extreme."
+      },
+      {
+        "name": "NAO / AO",
+        "value": "+NAO ~58% (Nov–Dec)",
+        "phase": "Live · winter driver",
+        "cls": "cool",
+        "read": "Now the mode that matters. Forecasts favour a positive NAO near-term (~58% Nov–Dec, mild/wet/windy northern Europe), falling to ~30% for Jan–Mar as the El Niño late-winter tilt toward −NAO and cold builds. See Europe & the Jet."
+      }
     ],
     "push": {
-      "desc": "Analyst synthesis — the net directional push of each active driver on Indian monsoon rainfall right now. Not an official index: a directional read (dry ← 0 → wet), with the +IOD bar shown as a forecast contribution.",
-      "labels": ["El Niño", "+IOD (forecast)", "MJO Phase 6", "SOI coupling"],
-      "values": [-0.8, 0.5, -0.2, -0.3],
-      "inference": "El Niño is the heavy hand — a strong suppressive push that the coupling (SOI) and the current MJO position both reinforce. The one force pulling the other way is the forecast positive IOD, and it is the whole game: if it develops as models suggest, it blunts the suppression the way it did in 1997, when a monster El Niño still delivered a near-normal Indian monsoon. Without it, the drivers align dry. Watch the IOD weekly values cross and hold above +0.4°C."
+      "desc": "Retrospective attribution — the net push of each driver on the just-closed Indian monsoon (dry ← 0 → wet). Not an official index: a directional read of why the season landed ~13% below normal despite a late counterweight.",
+      "labels": [
+        "El Niño",
+        "+IOD (late)",
+        "MJO",
+        "SOI coupling"
+      ],
+      "values": [
+        -0.9,
+        0.4,
+        0.0,
+        -0.3
+      ],
+      "inference": "The attribution of the closed season is clear: a record El Niño was the heavy suppressive hand, and the positive IOD — the one real counterweight — emerged too late and partially, pulling the outcome back from a 2015-style collapse to ~13% below rather than offsetting it to normal as in 1997. The MJO was neutral on balance; coupling reinforced the suppression. Net: a below-normal season, rescued only in part."
     },
-    "inference": "Read across the board and the drivers are aligned, not conflicting: a very strong El Niño, emphatic atmospheric coupling, a record multivariate index, and an MJO that is not helping. The single genuine uncertainty is the IOD — neutral today, forecast positive, and historically the one driver capable of overriding El Niño's grip on the monsoon. Everything else is pointing the same way."
+    "inference": "The board has turned a corner. The El Niño node is at a record peak but now starts its decline; the Indian-monsoon drivers are a closed story (a partial +IOD rescue that left the season ~13% below); and the live signal has moved to the Euro-Atlantic winter, where a positive NAO and — unusually for a peak Super El Niño — the earliest major stratospheric warming on record are fighting over the surface pattern. Watch the NAO and the stratosphere, not the tropics, from here."
   }
 }
