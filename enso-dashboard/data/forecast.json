@@ -69,10 +69,11 @@
         "conf": "High"
       }
     ],
-    "consensusInference": "The forecast has resolved to a record. The WMO declared 2026 the strongest El Niño since 1950 on December 3, and the Dec–Feb central-Pacific SST is forecast near +3.7°C, roughly 1°C above the 2015-16 peak. The one nuance worth stating precisely: on the conventional ONI the record is being broken outright, while on the stricter relative index (RONI) the CPC gives a ~60% chance of clearing the +2.5°C historic bar — down from 83% in October, reflecting how the warming background raises the bar. Either way the event is near-certain to persist through March 2027 (>79% strong-to-very-strong through JFM), peaks around NDJ, and begins weakening early in 2027. The debate is no longer whether there is a record, only its final margin on each index.",
+    "consensusInference": "The forecast has resolved to a record. The WMO declared 2026 the strongest El Niño since 1950 on December 3, JMA concurs, and the Dec–Feb central-Pacific SST is forecast near +3.6–3.7°C, roughly 1°C above the 2015-16 peak. The nuance worth stating precisely: on the conventional ONI the record is already broken (+2.6°C vs +2.59°C), while on the warming-adjusted RONI — the honest gauge — CPC puts the chance of clearing the +2.5°C since-1950 bar at ~60% for OND/NDJ. Either way the event is at its peak (ECMWF: around Dec 18–25) and holds strong-to-very-strong through JFM 2027 at >79%. The forward question shifts to the decay: strong El Niños are typically followed by La Niña, so a cool phase for H2 2027 is the emerging watch.",
     "timeline": {
       "labels": [
-        "NDJ'26",
+        "OND'26",
+        "NDJ",
         "DJF",
         "JFM'27",
         "FMA",
@@ -82,8 +83,7 @@
         "JJA",
         "JAS",
         "ASO",
-        "SON",
-        "OND"
+        "SON"
       ],
       "values": [
         100,
@@ -91,15 +91,15 @@
         100,
         100,
         99,
-        92,
-        60,
-        37,
+        95,
+        80,
+        58,
+        38,
         25,
-        18,
-        15,
-        12
+        22,
+        25
       ],
-      "inference": "These are probabilities that El Niño is present in each 3-month season, not its strength. El Niño is near-certain (100%) from NDJ 2026 through FMA 2027, then 92% (AMJ) and 60% (MJJ 2027), decaying to neutral by summer 2027 (37% El Niño in JJA, when neutral becomes most likely). The decline through spring–summer 2027 is the expected post-peak decay — the event is at its maximum now and weakens from early 2027, consistent with strong events fading rapidly after peak. Strength is at its ceiling (record on ONI, ~60% historic on RONI). The event has peaked; this curve traces its wind-down."
+      "inference": "Official-style probabilities that El Niño is present each 3-month season. Near-certain through the 2026–27 winter (100% to JFM), then a steep spring–summer 2027 decay — the expected end-of-event collapse, sharper than most because of the event's magnitude. The uptick at the far right flags the La Niña watch: strong El Niños usually hand off to a cool phase, so ENSO-neutral-to-La Niña is the base case for late 2027. Strength is at its ceiling now; the story from here is the hand-off, not the peak."
     }
   }
 }
