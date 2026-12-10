@@ -5,53 +5,52 @@
       "level": "Elevated",
       "levelPct": 72,
       "color": "#e25c4a",
-      "trend": "Materialising — CFPI 5.52% in July, seen >5% headline by Sept",
-      "summary": "The primary transmission channel, and it is now printing. Consumer food inflation reached 5.52% in July (from 4.78% in May and 5.32% in June), lifting headline CPI to a 19-month-high 4.45% — driven by vegetables and spices (ginger +84%, garlic +35%, onion +23%) with the West Asia war feeding through to transport and restaurants. A below-normal August–September (IMD <94% LPA) keeps pulses, oilseeds and vegetables under pressure even with adequate aggregate supply. Peak food-price pressure lands in Oct–Dec, coinciding with the strongest El Niño phase; economists see headline CPI above 5% by September and flag a possible RBI hike as early as December.",
+      "trend": "Elevated into Q1 2027",
+      "summary": "The dominant transmission channel, now realised. A ~13%-below-normal southwest monsoon — the worst since 2015 — concentrated in the southern peninsula and east, with southern reservoirs ~43% below average, keeps pulses, oilseeds and select vegetables under price pressure through the Oct–Dec window and into Q1 2027. Adequate national grain stocks cap the downside, but the distributional damage and a record El Niño's warm, dry winter tilt sustain the risk.",
       "drivers": [
-        "CFPI already at 5.52% (Jul) and rising — vegetables and spices leading, not a broad-based shock",
-        "Below-normal August (IMD <94% LPA) hits the month carrying ~29% of seasonal rain and ~20% of kharif sowing",
-        "Peak El Niño phase (Oct–Dec) aligns with the peak food-price window and pre-Budget sensitivity",
-        "West Asia war passing through to transport (4.43%) and restaurants (7.72%) — a second, non-monsoon leg",
-        "A positive IOD in September is the offset that could ease the monsoon channel (the 1997 template)"
+        "Southwest monsoon closed ~13% below normal (worst since 2015); south & east hardest hit",
+        "Southern reservoirs ~43% below average — rabi irrigation and drinking-water stress",
+        "Record El Niño's warm, dry winter tilt over north/central India pressures the rabi crop",
+        "Oct–Dec northeast monsoon the swing factor for southern supply and prices"
       ]
     },
     "channels": [
       {
         "name": "Drought Risk",
-        "level": "Moderate",
-        "levelPct": 48,
-        "color": "#e0992f",
-        "note": "~44% reservoir storage, recovered from 26% in early July but below normal; south/east basins critically low."
+        "level": "Elevated",
+        "levelPct": 60,
+        "color": "#e25c4a",
+        "note": "Southern peninsula acute (reservoirs ~43% below avg); north/central eased by July–Aug."
       },
       {
         "name": "Agriculture Risk",
-        "level": "Moderate",
-        "levelPct": 50,
-        "color": "#e0992f",
-        "note": "Kharif sowing gap narrowed to ~3% YoY (from ~23% in June); pulses, oilseeds and the south/east still exposed."
+        "level": "Elevated",
+        "levelPct": 58,
+        "color": "#e25c4a",
+        "note": "Kharif shortfall realised in south/east; rabi now exposed to a dry El Niño winter."
       },
       {
         "name": "Heatwave Risk",
         "level": "Elevated",
-        "levelPct": 62,
+        "levelPct": 66,
         "color": "#e25c4a",
-        "note": "El Niño years skew hot; pre- and post-monsoon windows the concern."
+        "note": "Record El Niño — warm winter and a hot pre-monsoon 2027 the concern."
       },
       {
         "name": "Flood Risk",
         "level": "Low",
-        "levelPct": 25,
+        "levelPct": 22,
         "color": "#5fb37e",
-        "note": "El Niño suppresses the heaviest monsoon flooding vs La Niña years."
+        "note": "El Niño suppressed the heaviest monsoon flooding; NE-monsoon spells the local exception."
       },
       {
         "name": "Water / Hydro Risk",
-        "level": "Moderate",
-        "levelPct": 48,
-        "color": "#e0992f",
-        "note": "Storage below the seasonal normal; southern and eastern basins the concern for hydro (NHPC, JSW) into rabi."
+        "level": "Elevated",
+        "levelPct": 58,
+        "color": "#e25c4a",
+        "note": "Southern hydro and rabi irrigation exposed to the ~43%-below-average reservoir deficit."
       }
     ],
-    "riskInference": "The dominant channel for India in 2026 is no longer a forecast — it is a print. Food inflation has climbed for three straight months to 5.52%, and the analytically important feature is the timing alignment: the peak El Niño phase (Oct–Dec), peak food-price pressure, unfavourable base effects, and pre-Budget sensitivity all converge in the same window, with economists already pencilling headline CPI above 5% by September and a possible December RBI hike. The reservoir recovery removes the supply-collapse tail but not the price pressure. The single mitigant worth tracking is the September IOD: a positive turn would ease the monsoon leg, though the West Asia crude channel would remain. This is the channel to position around, not the headline monsoon number."
+    "riskInference": "With the southwest monsoon closed ~13% below normal and El Niño at record strength, the risk picture has hardened from the spring's forecast into a realised, south-weighted stress. Food inflation remains the channel to position around, but the locus has shifted: the national grain buffer holds, yet the southern peninsula and east carry an acute drought-and-water deficit (reservoirs ~43% below average) into the rabi season. The Oct–Dec northeast monsoon — which a record El Niño typically enhances — is now the single most important swing factor: a wet northeast monsoon relieves the south, a dry one compounds the deficit into a difficult Q1 2027."
   }
 }
